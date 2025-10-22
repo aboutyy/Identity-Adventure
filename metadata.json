@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 冒险引擎",
+  "description": "一个由 Gemini 驱动的无限选择你自己的冒险游戏。你的选择会真正改变情节，配有 AI 生成的图像、动态物品栏和任务追踪。",
+  "requestFramePermissions": []
+}
